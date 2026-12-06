@@ -1,1 +1,1 @@
-{"apkUrl":"https://github.com/gen26k-del/muse-team/releases/download/v1.0.1/MuseTeam-v1.0.1.apk","notes":"New: icons on the bottom tabs (Team, Tasks, Room, Routines, Invite).","versionCode":2,"versionName":"1.0.1"}
+{"apkUrl":"https://github.com/gen26k-del/muse-team/releases/download/v1.0.2/MuseTeam-v1.0.2.apk","notes":"Removed the invite link (it pointed to a placeholder address). Invites now work by message and code only.","versionCode":3,"versionName":"1.0.2"}
